@@ -1,4 +1,4 @@
-## tcrdyanmics 
+## tcrdynamics 
 
 
 The tcrdynamics package includes the following functionality:  
