@@ -1,6 +1,7 @@
-Welcome to the tcrdynamics wiki!
+## tcrdyanmics 
 
-The tcrdynamics package:  
+
+The tcrdynamics package includes the following functionality:  
 
 ### tcrdynamics_id
 
